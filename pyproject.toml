@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "go-clarifi-mcp"
+version = "1.0.0"
+description = "Physics-based Insurance Modeling for MCP"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp",
+    "fastmcp",
+    "numpy",
+    "scipy",
+    "pandas",
+    "pydantic",
+    "python-dotenv"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
